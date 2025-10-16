@@ -1,0 +1,28 @@
+.class1 { 
+    width: 200px;
+    justify-content: center;
+    align-items: center;
+    text-align: center; 
+    
+}
+
+.class2 { 
+    width: 100px;
+    justify-content: center;
+    align-items: center;
+    text-align: center; 
+    background-color: rgb(127, 185, 127);
+}
+
+
+
+.class3 { 
+    width: 100px;
+    justify-content: center;
+    align-items: center;
+    text-align: center; 
+    background-color: rgb(243, 131, 131);}
+
+.class4 {
+    
+}
